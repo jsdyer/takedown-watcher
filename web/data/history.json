@@ -1,12 +1,12 @@
 {
  "classification_note": "Version 2 reclassifies stored observations without changing their observation times; ordinary failures do not establish takedown or responsibility.",
- "last_run": "2026-12-04T14:31:14Z",
+ "last_run": "2026-12-04T19:20:57Z",
  "last_run_summary": {
-  "checked": 4,
+  "checked": 8,
   "failed": 0,
-  "watched": 4
+  "watched": 8
  },
- "last_success": "2026-12-04T14:31:14Z",
+ "last_success": "2026-12-04T19:20:57Z",
  "schema": 1,
  "targets": {
   "example.com": {
@@ -77,7 +77,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-04T14:31:14Z",
+    "at": "2026-12-04T19:20:57Z",
     "classification_version": 2,
     "dns": {
      "a": [
@@ -138,8 +138,8 @@
     "state": "live"
    },
    "first_checked": "2026-11-24T05:49:02Z",
-   "last_checked": "2026-12-04T14:31:14Z",
-   "note": "Control entry - should always report \"live\"",
+   "last_checked": "2026-12-04T19:20:57Z",
+   "note": "Reserved control for an ordinary web response",
    "reported": null,
    "target": "example.com",
    "url": "https://example.com/",
@@ -279,6 +279,137 @@
    "reported": null,
    "target": "example.org",
    "url": "https://example.org/",
+   "watched": false
+  },
+  "freevaccinecovax.org": {
+   "changes": [
+    {
+     "actor": null,
+     "at": "2026-12-04T19:20:57Z",
+     "classification_version": 2,
+     "dns": {
+      "a": [
+       "54.235.210.28"
+      ],
+      "aaaa": [],
+      "status": "NOERROR"
+     },
+     "http": {
+      "chain": [
+       {
+        "status": 200,
+        "url": "https://freevaccinecovax.org/"
+       }
+      ],
+      "cloudflare": false,
+      "cloudflare_warning": false,
+      "final_url": "https://freevaccinecovax.org/",
+      "server": "nginx",
+      "status": 200,
+      "suspended": false,
+      "title": null,
+      "tls_error": null
+     },
+     "network": {
+      "as_domain": "amazon.com",
+      "as_name": "Amazon.com, Inc.",
+      "asn": "AS14618",
+      "country_code": "US",
+      "ip": "54.235.210.28"
+     },
+     "rdap": {
+      "expires": "2027-04-20T12:00:35.941Z",
+      "found": true,
+      "nameservers": [
+       "ns1.seizedservers.com",
+       "ns2.seizedservers.com"
+      ],
+      "registered": "2021-04-20T12:00:35.941Z",
+      "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+      "registrar_abuse": "abuse@publicdomainregistry.com",
+      "statuses": [
+       "client transfer prohibited",
+       "server delete prohibited",
+       "server renew prohibited",
+       "server transfer prohibited",
+       "server update prohibited"
+      ]
+     },
+     "reputation": {
+      "isp": "Amazon.com, Inc.",
+      "reports": 0,
+      "score": 0,
+      "usage": "Data Center/Web Hosting/Transit"
+     },
+     "state": "live"
+    }
+   ],
+   "current": {
+    "actor": null,
+    "at": "2026-12-04T19:20:57Z",
+    "classification_version": 2,
+    "dns": {
+     "a": [
+      "54.235.210.28"
+     ],
+     "aaaa": [],
+     "status": "NOERROR"
+    },
+    "http": {
+     "chain": [
+      {
+       "status": 200,
+       "url": "https://freevaccinecovax.org/"
+      }
+     ],
+     "cloudflare": false,
+     "cloudflare_warning": false,
+     "final_url": "https://freevaccinecovax.org/",
+     "server": "nginx",
+     "status": 200,
+     "suspended": false,
+     "title": null,
+     "tls_error": null
+    },
+    "network": {
+     "as_domain": "amazon.com",
+     "as_name": "Amazon.com, Inc.",
+     "asn": "AS14618",
+     "country_code": "US",
+     "ip": "54.235.210.28"
+    },
+    "rdap": {
+     "expires": "2027-04-20T12:00:35.941Z",
+     "found": true,
+     "nameservers": [
+      "ns1.seizedservers.com",
+      "ns2.seizedservers.com"
+     ],
+     "registered": "2021-04-20T12:00:35.941Z",
+     "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+     "registrar_abuse": "abuse@publicdomainregistry.com",
+     "statuses": [
+      "client transfer prohibited",
+      "server delete prohibited",
+      "server renew prohibited",
+      "server transfer prohibited",
+      "server update prohibited"
+     ]
+    },
+    "reputation": {
+     "isp": "Amazon.com, Inc.",
+     "reports": 0,
+     "score": 0,
+     "usage": "Data Center/Web Hosting/Transit"
+    },
+    "state": "live"
+   },
+   "first_checked": "2026-12-04T19:20:57Z",
+   "last_checked": "2026-12-04T19:20:57Z",
+   "note": "Company impersonation",
+   "reported": null,
+   "target": "freevaccinecovax.org",
+   "url": "https://freevaccinecovax.org/",
    "watched": true
   },
   "https://example.net/login": {
@@ -415,6 +546,291 @@
    "reported": null,
    "target": "https://example.net/login",
    "url": "https://example.net/login",
+   "watched": false
+  },
+  "nft-uni.com": {
+   "changes": [
+    {
+     "actor": null,
+     "at": "2026-12-04T19:20:57Z",
+     "classification_version": 2,
+     "dns": {
+      "a": [
+       "12.97.28.149"
+      ],
+      "aaaa": [],
+      "status": "NOERROR"
+     },
+     "http": {
+      "chain": [],
+      "error": "str: CERTIFICATE_VERIFY_FAILED",
+      "tls_error": null
+     },
+     "network": {
+      "as_domain": "att.com",
+      "as_name": "AT&T Enterprises, LLC",
+      "asn": "AS7018",
+      "country_code": "US",
+      "ip": "12.97.28.149"
+     },
+     "rdap": {
+      "expires": "2027-11-03T01:40:56Z",
+      "found": true,
+      "nameservers": [
+       "ns1.usssdomainseizure.com",
+       "ns2.usssdomainseizure.com"
+      ],
+      "registered": "2023-11-03T01:40:56Z",
+      "registrar": "Gname.com Pte. Ltd.",
+      "registrar_abuse": "complaint@gname.com",
+      "statuses": [
+       "client transfer prohibited",
+       "server delete prohibited",
+       "server transfer prohibited",
+       "server update prohibited"
+      ]
+     },
+     "reputation": {
+      "isp": "COMMUNICATION CENTER",
+      "reports": 0,
+      "score": 0,
+      "usage": "Fixed Line ISP"
+     },
+     "state": "unreachable"
+    }
+   ],
+   "current": {
+    "actor": null,
+    "at": "2026-12-04T19:20:57Z",
+    "classification_version": 2,
+    "dns": {
+     "a": [
+      "12.97.28.149"
+     ],
+     "aaaa": [],
+     "status": "NOERROR"
+    },
+    "http": {
+     "chain": [],
+     "error": "str: CERTIFICATE_VERIFY_FAILED",
+     "tls_error": null
+    },
+    "network": {
+     "as_domain": "att.com",
+     "as_name": "AT&T Enterprises, LLC",
+     "asn": "AS7018",
+     "country_code": "US",
+     "ip": "12.97.28.149"
+    },
+    "rdap": {
+     "expires": "2027-11-03T01:40:56Z",
+     "found": true,
+     "nameservers": [
+      "ns1.usssdomainseizure.com",
+      "ns2.usssdomainseizure.com"
+     ],
+     "registered": "2023-11-03T01:40:56Z",
+     "registrar": "Gname.com Pte. Ltd.",
+     "registrar_abuse": "complaint@gname.com",
+     "statuses": [
+      "client transfer prohibited",
+      "server delete prohibited",
+      "server transfer prohibited",
+      "server update prohibited"
+     ]
+    },
+    "reputation": {
+     "isp": "COMMUNICATION CENTER",
+     "reports": 0,
+     "score": 0,
+     "usage": "Fixed Line ISP"
+    },
+    "state": "unreachable"
+   },
+   "first_checked": "2026-12-04T19:20:57Z",
+   "last_checked": "2026-12-04T19:20:57Z",
+   "note": "Cryptocurrency fraud investigation",
+   "reported": null,
+   "target": "nft-uni.com",
+   "url": "https://nft-uni.com/",
+   "watched": true
+  },
+  "okex-nft.net": {
+   "changes": [
+    {
+     "actor": null,
+     "at": "2026-12-04T19:20:57Z",
+     "classification_version": 2,
+     "dns": {
+      "a": [],
+      "aaaa": [],
+      "status": "NXDOMAIN"
+     },
+     "http": null,
+     "rdap": {
+      "found": false
+     },
+     "state": "nxdomain"
+    }
+   ],
+   "current": {
+    "actor": null,
+    "at": "2026-12-04T19:20:57Z",
+    "classification_version": 2,
+    "dns": {
+     "a": [],
+     "aaaa": [],
+     "status": "NXDOMAIN"
+    },
+    "http": null,
+    "rdap": {
+     "found": false
+    },
+    "state": "nxdomain"
+   },
+   "first_checked": "2026-12-04T19:20:57Z",
+   "last_checked": "2026-12-04T19:20:57Z",
+   "note": "Cryptocurrency fraud investigation",
+   "reported": null,
+   "target": "okex-nft.net",
+   "url": "https://okex-nft.net/",
+   "watched": true
+  },
+  "raidforums.com": {
+   "changes": [
+    {
+     "actor": null,
+     "at": "2026-12-04T19:20:57Z",
+     "classification_version": 2,
+     "dns": {
+      "a": [
+       "104.21.49.28",
+       "172.67.140.128"
+      ],
+      "aaaa": [
+       "2606:4700:3031::6815:311c",
+       "2606:4700:3034::ac43:8c80"
+      ],
+      "status": "NOERROR"
+     },
+     "http": {
+      "chain": [
+       {
+        "status": 200,
+        "url": "https://raidforums.com/"
+       }
+      ],
+      "cloudflare": true,
+      "cloudflare_warning": false,
+      "final_url": "https://raidforums.com/",
+      "server": "cloudflare",
+      "status": 200,
+      "suspended": false,
+      "title": "Domain Seizure",
+      "tls_error": null
+     },
+     "network": {
+      "as_domain": "cloudflare.com",
+      "as_name": "Cloudflare, Inc.",
+      "asn": "AS13335",
+      "country_code": "US",
+      "ip": "104.21.49.28"
+     },
+     "rdap": {
+      "expires": "2031-03-04T09:36:24Z",
+      "found": true,
+      "nameservers": [
+       "jocelyn.ns.cloudflare.com",
+       "plato.ns.cloudflare.com"
+      ],
+      "registered": "2015-03-19T20:22:08Z",
+      "registrar": "Cloudflare, Inc.",
+      "registrar_abuse": "registrar-abuse@cloudflare.com",
+      "statuses": [
+       "client transfer prohibited",
+       "server delete prohibited",
+       "server transfer prohibited",
+       "server update prohibited"
+      ]
+     },
+     "reputation": {
+      "isp": "Cloudflare, Inc.",
+      "reports": 0,
+      "score": 0,
+      "usage": "Content Delivery Network"
+     },
+     "state": "live"
+    }
+   ],
+   "current": {
+    "actor": null,
+    "at": "2026-12-04T19:20:57Z",
+    "classification_version": 2,
+    "dns": {
+     "a": [
+      "104.21.49.28",
+      "172.67.140.128"
+     ],
+     "aaaa": [
+      "2606:4700:3031::6815:311c",
+      "2606:4700:3034::ac43:8c80"
+     ],
+     "status": "NOERROR"
+    },
+    "http": {
+     "chain": [
+      {
+       "status": 200,
+       "url": "https://raidforums.com/"
+      }
+     ],
+     "cloudflare": true,
+     "cloudflare_warning": false,
+     "final_url": "https://raidforums.com/",
+     "server": "cloudflare",
+     "status": 200,
+     "suspended": false,
+     "title": "Domain Seizure",
+     "tls_error": null
+    },
+    "network": {
+     "as_domain": "cloudflare.com",
+     "as_name": "Cloudflare, Inc.",
+     "asn": "AS13335",
+     "country_code": "US",
+     "ip": "104.21.49.28"
+    },
+    "rdap": {
+     "expires": "2031-03-04T09:36:24Z",
+     "found": true,
+     "nameservers": [
+      "jocelyn.ns.cloudflare.com",
+      "plato.ns.cloudflare.com"
+     ],
+     "registered": "2015-03-19T20:22:08Z",
+     "registrar": "Cloudflare, Inc.",
+     "registrar_abuse": "registrar-abuse@cloudflare.com",
+     "statuses": [
+      "client transfer prohibited",
+      "server delete prohibited",
+      "server transfer prohibited",
+      "server update prohibited"
+     ]
+    },
+    "reputation": {
+     "isp": "Cloudflare, Inc.",
+     "reports": 0,
+     "score": 0,
+     "usage": "Content Delivery Network"
+    },
+    "state": "live"
+   },
+   "first_checked": "2026-12-04T19:20:57Z",
+   "last_checked": "2026-12-04T19:20:57Z",
+   "note": "RaidForums",
+   "reported": null,
+   "target": "raidforums.com",
+   "url": "https://raidforums.com/",
    "watched": true
   },
   "takedown-demo.invalid": {
@@ -437,7 +853,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-04T14:31:14Z",
+    "at": "2026-12-04T19:20:57Z",
     "classification_version": 2,
     "dns": {
      "a": [],
@@ -451,11 +867,217 @@
     "state": "nxdomain"
    },
    "first_checked": "2026-11-24T05:49:02Z",
-   "last_checked": "2026-12-04T14:31:14Z",
-   "note": "Demonstration control - reserved nonresolving name, never a registered domain",
+   "last_checked": "2026-12-04T19:20:57Z",
+   "note": "Reserved control for a name that cannot resolve",
    "reported": null,
    "target": "takedown-demo.invalid",
    "url": "https://takedown-demo.invalid/",
+   "watched": true
+  },
+  "tickmilleas.com": {
+   "changes": [
+    {
+     "actor": null,
+     "at": "2026-12-04T19:20:57Z",
+     "classification_version": 2,
+     "dns": {
+      "a": [
+       "104.21.65.110",
+       "172.67.162.245"
+      ],
+      "aaaa": [
+       "2606:4700:3032::ac43:a2f5",
+       "2606:4700:3034::6815:416e"
+      ],
+      "status": "NOERROR"
+     },
+     "http": {
+      "chain": [
+       {
+        "status": 200,
+        "url": "https://tickmilleas.com/"
+       }
+      ],
+      "cloudflare": true,
+      "cloudflare_warning": false,
+      "final_url": "https://tickmilleas.com/",
+      "server": "cloudflare",
+      "status": 200,
+      "suspended": false,
+      "title": "This Website Has Been Seized",
+      "tls_error": null
+     },
+     "network": {
+      "as_domain": "cloudflare.com",
+      "as_name": "Cloudflare, Inc.",
+      "asn": "AS13335",
+      "country_code": "US",
+      "ip": "104.21.65.110"
+     },
+     "rdap": {
+      "expires": "2027-11-05T03:41:55Z",
+      "found": true,
+      "nameservers": [
+       "ns1.fbi.seized.gov",
+       "ns2.fbi.seized.gov"
+      ],
+      "registered": "2025-11-05T03:41:55Z",
+      "registrar": "Gname.com Pte. Ltd.",
+      "registrar_abuse": "complaint@gname.com",
+      "statuses": [
+       "client transfer prohibited",
+       "server delete prohibited",
+       "server transfer prohibited",
+       "server update prohibited"
+      ]
+     },
+     "reputation": {
+      "isp": "Cloudflare, Inc.",
+      "reports": 0,
+      "score": 0,
+      "usage": "Content Delivery Network"
+     },
+     "state": "live"
+    }
+   ],
+   "current": {
+    "actor": null,
+    "at": "2026-12-04T19:20:57Z",
+    "classification_version": 2,
+    "dns": {
+     "a": [
+      "104.21.65.110",
+      "172.67.162.245"
+     ],
+     "aaaa": [
+      "2606:4700:3032::ac43:a2f5",
+      "2606:4700:3034::6815:416e"
+     ],
+     "status": "NOERROR"
+    },
+    "http": {
+     "chain": [
+      {
+       "status": 200,
+       "url": "https://tickmilleas.com/"
+      }
+     ],
+     "cloudflare": true,
+     "cloudflare_warning": false,
+     "final_url": "https://tickmilleas.com/",
+     "server": "cloudflare",
+     "status": 200,
+     "suspended": false,
+     "title": "This Website Has Been Seized",
+     "tls_error": null
+    },
+    "network": {
+     "as_domain": "cloudflare.com",
+     "as_name": "Cloudflare, Inc.",
+     "asn": "AS13335",
+     "country_code": "US",
+     "ip": "104.21.65.110"
+    },
+    "rdap": {
+     "expires": "2027-11-05T03:41:55Z",
+     "found": true,
+     "nameservers": [
+      "ns1.fbi.seized.gov",
+      "ns2.fbi.seized.gov"
+     ],
+     "registered": "2025-11-05T03:41:55Z",
+     "registrar": "Gname.com Pte. Ltd.",
+     "registrar_abuse": "complaint@gname.com",
+     "statuses": [
+      "client transfer prohibited",
+      "server delete prohibited",
+      "server transfer prohibited",
+      "server update prohibited"
+     ]
+    },
+    "reputation": {
+     "isp": "Cloudflare, Inc.",
+     "reports": 0,
+     "score": 0,
+     "usage": "Content Delivery Network"
+    },
+    "state": "live"
+   },
+   "first_checked": "2026-12-04T19:20:57Z",
+   "last_checked": "2026-12-04T19:20:57Z",
+   "note": "Investment impersonation",
+   "reported": null,
+   "target": "tickmilleas.com",
+   "url": "https://tickmilleas.com/",
+   "watched": true
+  },
+  "weleakinfo.com": {
+   "changes": [
+    {
+     "actor": null,
+     "at": "2026-12-04T19:20:57Z",
+     "classification_version": 2,
+     "dns": {
+      "a": [],
+      "aaaa": [],
+      "status": "NOERROR"
+     },
+     "http": null,
+     "rdap": {
+      "expires": "2027-08-24T12:45:36Z",
+      "found": true,
+      "nameservers": [
+       "jocelyn.ns.cloudflare.com",
+       "plato.ns.cloudflare.com"
+      ],
+      "registered": "2016-08-24T12:45:36Z",
+      "registrar": "Dynadot Inc",
+      "registrar_abuse": "abuse@dynadot.com",
+      "statuses": [
+       "client transfer prohibited",
+       "server delete prohibited",
+       "server transfer prohibited",
+       "server update prohibited"
+      ]
+     },
+     "state": "no-address"
+    }
+   ],
+   "current": {
+    "actor": null,
+    "at": "2026-12-04T19:20:57Z",
+    "classification_version": 2,
+    "dns": {
+     "a": [],
+     "aaaa": [],
+     "status": "NOERROR"
+    },
+    "http": null,
+    "rdap": {
+     "expires": "2027-08-24T12:45:36Z",
+     "found": true,
+     "nameservers": [
+      "jocelyn.ns.cloudflare.com",
+      "plato.ns.cloudflare.com"
+     ],
+     "registered": "2016-08-24T12:45:36Z",
+     "registrar": "Dynadot Inc",
+     "registrar_abuse": "abuse@dynadot.com",
+     "statuses": [
+      "client transfer prohibited",
+      "server delete prohibited",
+      "server transfer prohibited",
+      "server update prohibited"
+     ]
+    },
+    "state": "no-address"
+   },
+   "first_checked": "2026-12-04T19:20:57Z",
+   "last_checked": "2026-12-04T19:20:57Z",
+   "note": "WeLeakInfo",
+   "reported": null,
+   "target": "weleakinfo.com",
+   "url": "https://weleakinfo.com/",
    "watched": true
   }
  }
