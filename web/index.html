@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="{{DESCRIPTION}}">
-  <title>Domain DNS and Website Status Change Tracker · CoolCode</title>
+  <title>Domain Seizures and Website Status History · CoolCode</title>
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.mjs"></script>
   {{VISIT_COUNTER}}
@@ -14,13 +14,19 @@
   <a class="skip" href="#main">Skip to content</a>
   <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
   <main id="main">
-    <p class="eyebrow">Abuse reporting</p>
+    <p class="eyebrow">Domain history</p>
     <h1>{{TITLE}}</h1>
     <p class="intro">{{DESCRIPTION}}</p>
 
+    <section aria-labelledby="case-title">
+      <h2 id="case-title">What happens to a domain after a seizure?</h2>
+      <p>A seized name can still serve a notice, redirect or change hands. Each card pairs an official announcement with a later observation. “Live” means a web server answered successfully. It tells you nothing about who runs it now or whether it is safe.</p>
+      <p>Names are displayed with [.] for safety. Open the evidence here without visiting a watched site. Announcement dates are separate from personal abuse reports and never start a response timer.</p>
+      <div class="panels" id="cases">{{CASES}}</div>
+    </section>
     <section aria-labelledby="watch-title">
-      <h2 id="watch-title">Watched domains</h2>
-      <p>The bundled example.com, example.org, example.net and .invalid entries are demonstration controls, not abuse cases. Add your own targets in the repository watchlist.</p>
+      <h2 id="watch-title">All checks and comparison controls</h2>
+      <p>Choose a name for DNS, registration, HTTP evidence and a timeline. Reserved example and .invalid names provide comparison checks. The report columns apply only when a watchlist entry records a separate abuse report.</p>
       <p id="run-info" class="muted">Loading the latest checks…</p>
       <div class="actions">
         <label class="inline"><input type="checkbox" id="show-removed"> Include domains no longer on the watchlist</label>
@@ -32,9 +38,10 @@
         </table>
       </div>
       <p id="empty" hidden>No checks yet. Run <strong>Takedown watcher · Collect</strong> from the Actions tab to take the first capture.</p>
-      <div id="details"></div>
+
     </section>
 
+    <div id="details"></div>
     <section aria-labelledby="check-title">
       <h2 id="check-title">Check a domain now</h2>
       <p>Looks up DNS and the registration record from your browser. It cannot load the site itself or prove why a domain stopped working.</p>
@@ -52,8 +59,8 @@
       <dl id="legend" class="facts"></dl>
     </section>
 
-    <aside><strong>Evidence, not attribution.</strong> Timeouts, HTTP errors, missing DNS and missing RDAP records do not prove a takedown or identify who acted. A registry hold identifies a registry/registrar role, but not its cause. Suspension pages and CDN warnings are indicators. Times are first observations at six-hour checks, measured approximately from a date-only report field.</aside>
-    <aside aria-label="Privacy"><strong>What leaves your browser.</strong> The table is a static file published with this page. “Check a domain now” sends the domain you type to Cloudflare DNS (cloudflare-dns.com) and to rdap.org, which forwards it to the domain's registry. Nothing is stored.</aside>
+    <aside><strong>Reading the evidence.</strong> Timeouts, HTTP errors, missing DNS and missing RDAP records do not prove a takedown or identify who acted. A registry hold identifies a registry/registrar role, but not its cause. Suspension pages and CDN warnings are indicators. Times are first observations at six-hour checks, measured approximately from a date-only report field.</aside>
+    <aside aria-label="Privacy"><strong>What leaves your browser.</strong> The case cards and observation history load from CoolCode. Opening a source link visits the agency website. “Check a domain now” sends the domain you type to Cloudflare DNS (cloudflare-dns.com) and to rdap.org, which forwards it to the domain's registry. Nothing is stored.</aside>
     <noscript><p>This tool needs JavaScript to show the checks.</p></noscript>
   </main>
   <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>

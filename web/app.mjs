@@ -27,14 +27,22 @@ function fact(list, term, value) {
   list.append(el('dt', term), el('dd', Array.isArray(value) ? value.join(', ') : String(value)));
 }
 
+const cards = new Map(Array.from(document.querySelectorAll('.case'), card => [card.dataset.target, card]));
+const displayName = target => cards.has(target) ? target.replaceAll('.', '[.]') : target;
+
 function renderDetails(row) {
   const box = $('#details');
   box.replaceChildren();
   const article = el('article', null, { class: 'detail', 'aria-labelledby': 'detail-title' });
-  article.append(el('h3', row.target, { id: 'detail-title' }));
+  article.append(el('h3', displayName(row.target), { id: 'detail-title', tabindex: '-1' }));
   const facts = el('dl', null, { class: 'facts' });
   const c = row.current;
-  fact(facts, 'Checked URL', row.url);
+  const card = cards.get(row.target);
+  if (card) article.append(card.querySelector('.notice').cloneNode(true), el('p', 'The observations below begin when CoolCode started monitoring this name. Earlier activity is unknown.'));
+  else fact(facts, 'Checked URL', row.url);
+  fact(facts, 'Last successful observation', when(row.lastChecked));
+  fact(facts, 'Observed state', row.state ? stateInfo(row.state).label : 'Awaiting a successful check');
+  if (row.reported) fact(facts, 'First indicator after report', row.takedown ? '~' + row.takedown.afterReport : 'No qualifying interval');
   fact(facts, 'Note', row.note);
   fact(facts, 'DNS', c.dns ? `${c.dns.status}${c.dns.a?.length || c.dns.aaaa?.length ? ' → ' + [...(c.dns.a ?? []), ...(c.dns.aaaa ?? [])].join(', ') : ''}` : null);
   fact(facts, 'Network', c.network?.asn ? `${c.network.asn} ${c.network.as_name ?? ''} (${c.network.country_code ?? '?'})` : null);
@@ -44,7 +52,7 @@ function renderDetails(row) {
   fact(facts, 'Registered', c.rdap?.registered ? when(c.rdap.registered) : null);
   fact(facts, 'Nameservers', c.rdap?.nameservers);
   fact(facts, 'HTTP', c.http ? (c.http.error ?? `${c.http.status}${c.http.title ? ` · “${c.http.title}”` : ''}`) : null);
-  fact(facts, 'Behind Cloudflare', c.http?.cloudflare ? 'Yes — report to Cloudflare as well as the origin host' : null);
+  fact(facts, 'Behind Cloudflare', c.http?.cloudflare ? 'Cloudflare response markers observed' : null);
   fact(facts, 'Certificate problem', c.http?.tls_error);
   fact(facts, 'AbuseIPDB', c.reputation ? `confidence ${c.reputation.score}% · ${c.reputation.reports} reports` : null);
   fact(facts, 'Last check failed', row.lastError ? `${when(row.lastError.at)}: ${row.lastError.error}` : null);
@@ -67,10 +75,29 @@ function renderDetails(row) {
   }
   article.append(list);
   box.append(article);
+  $('#detail-title').focus();
+  $('#detail-title').scrollIntoView({block:'start'});
 }
 
 function render() {
   const { rows, lastRun, unwatched } = summarize(history, { includeUnwatched: $('#show-removed').checked });
+  $('#details').replaceChildren();
+  const all = new Map(summarize(history, { includeUnwatched: true }).rows.map(row => [row.target, row]));
+  for (const [target, card] of cards) {
+    const row = all.get(target);
+    const reading = card.querySelector('.reading');
+    reading.replaceChildren();
+    if (!row) {
+      reading.textContent = 'No published observation yet.';
+      continue;
+    }
+    if (!row.watched) reading.append('Archived · ');
+    if (row.lastError) reading.append('Latest check failed. ');
+    if (row.state) reading.append(badge(row.state), ' · ', when(row.lastChecked), el('br'));
+    const button = el('button', 'Inspect evidence', {type:'button', 'aria-label':'Inspect evidence for '+displayName(target)});
+    button.onclick = () => renderDetails(row);
+    reading.append(button);
+  }
   $('#run-info').textContent = lastRun
     ? `Last capture: ${when(lastRun)}. ${rows.length} ${rows.length === 1 ? 'target' : 'targets'} shown${unwatched ? `, ${unwatched} removed from the watchlist` : ''}.`
     : 'No capture has run yet.';
@@ -80,7 +107,7 @@ function render() {
   for (const row of rows) {
     const tr = el('tr');
     const cell = el('td');
-    const button = el('button', row.target, { type: 'button', class: 'link' });
+    const button = el('button', displayName(row.target), { type: 'button', class: 'link' });
     button.addEventListener('click', () => renderDetails(row));
     cell.append(button);
     if (row.note) cell.append(el('p', row.note, {class:'muted small'}));

@@ -16,17 +16,15 @@
 # This repository is public, so everything in this file is visible to anyone.
 # Only list domains you are comfortable naming publicly.
 #
-# The entries below are safe demonstration targets, not real abuse cases.
+# Public seizure announcements and source links are in web/data/cases.json.
+# An announcement is not the date of a personal abuse report.
+tickmilleas.com | | Investment impersonation
+nft-uni.com | | Cryptocurrency fraud investigation
+okex-nft.net | | Cryptocurrency fraud investigation
+raidforums.com | | RaidForums
+freevaccinecovax.org | | Company impersonation
+weleakinfo.com | | WeLeakInfo
 
-# Control: an IANA-reserved domain that should always stay up.
-example.com |  | Control entry - should always report "live"
-
-# Another IANA demonstration control.
-example.org | | Demonstration control - no abuse report was made
-
-# A full URL rather than a bare domain.
-https://example.net/login | | Demonstration control - an HTTP 404 is not a takedown
-
-# The .invalid TLD can never resolve, so this shows the "NXDOMAIN" state
-# without implying any registrar action.
-takedown-demo.invalid | | Demonstration control - reserved nonresolving name, never a registered domain
+# Reserved controls for comparison. Previous controls remain in the archive.
+example.com | | Reserved control for an ordinary web response
+takedown-demo.invalid | | Reserved control for a name that cannot resolve

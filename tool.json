@@ -1,14 +1,16 @@
 {
   "id": "takedown-watcher",
   "title": "Takedown Watcher",
-  "description": "Track DNS, registration and HTTP changes for watched domains, with dated evidence and cautious takedown indicators.",
+  "description": "Explore documented domain seizures alongside later DNS, registration and website checks. Follow changes over time or check a domain yourself.",
   "category": "security",
   "tags": [
     "phishing",
     "abuse reports",
     "takedown",
     "dns",
-    "rdap"
+    "rdap",
+    "domain seizures",
+    "domain history"
   ],
   "icon": "shield-alert",
   "url": "/takedown-watcher/",
@@ -17,7 +19,7 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
-    "detail": "Checks of each watched domain run every six hours on GitHub; the instant check asks Cloudflare DNS and RDAP from your browser.",
+    "detail": "U.S. Justice Department announcements provide case dates. GitHub checks watched names every six hours. Instant checks use Cloudflare DNS and RDAP.",
     "cadence": "Every six hours at :23 UTC"
   }
 }

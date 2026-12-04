@@ -48,3 +48,11 @@ button.link { background: none; border: 0; padding: 0; min-height: 0; color: inh
 .timeline time { font-family: ui-monospace, monospace; font-size: .9rem; }
 @media (max-width: 40rem) { .panels, .facts { grid-template-columns: 1fr; } .facts dd { margin-bottom: .5rem; } main { padding-block: 1.5rem; } }
 @media (prefers-color-scheme: dark) { :root { --paper: #17201c; --surface: #222d26; --ink: #f0efdf; --muted: #c3cfbc; --line: #64755d; } }
+.case {display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere;padding:1rem;border:1px solid var(--line);border-top:4px solid #588874}
+.case h3 {margin:0}
+.case .notice {margin-top:auto}
+.reading {margin-bottom:0}
+.reading button {margin-top:.65rem}
+#details:not(:empty) {padding:1.25rem;background:var(--surface);border:1px solid var(--line)}
+#details .detail {margin:0;border:0;padding:0}
+#detail-title {scroll-margin-top:2rem}

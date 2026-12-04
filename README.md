@@ -1,14 +1,15 @@
 # Takedown Watcher
 
 Tracks DNS, registration and HTTP changes for a configurable watchlist every
-six hours. Published at `coolcode.ca/takedown-watcher/`. The supplied watchlist
-contains **demonstration controls, not allegations of abuse**. Replace or extend
-`watchlist.txt` with targets you actually want to monitor.
+six hours. Published at `coolcode.ca/takedown-watcher/`. The watchlist follows names
+identified in dated U.S. Justice Department seizure announcements alongside
+reserved comparison controls. The cases are a manually selected historical
+sample. Domain ownership and content can change.
 
 ## Using the tool
 
 <!-- coolcode:guide -->
-Inspect each target's DNS, registration and HTTP evidence and timeline. Ordinary HTTP errors, missing DNS answers, TLS failures and a missing RDAP record do not prove a takedown or identify who acted. Registry hold statuses identify a registrar/registry role but not its reason. “First indicator after report” appears only after an observed live state and a later hold, suspension message or CDN warning; it is an approximate observation interval, not a confirmed response time. Failed DNS checks retain the previous observation and show the error.
+Open a seizure announcement, then inspect the later DNS, registration and HTTP timeline without visiting the watched site. A live response may be a seizure notice. Announcement dates never start the abuse-report timer. Failed checks retain the previous observation.
 <!-- /coolcode:guide -->
 
 **Check a domain now** queries Cloudflare DNS and RDAP in your browser. It does
@@ -65,8 +66,24 @@ https://shop.example.net/checkout | 2026-11-21 |
 limit on the number of entries. **This repository is public: anything in the
 watchlist is visible to everyone.**
 
-A watchlist change needs only a normal commit; the next scheduled run picks it
-up. To check immediately, run **Takedown watcher · Collect** from the Actions tab.
+For an official case card, also append an object to `web/data/cases.json`.
+Use the exact bare watchlist name as `target`, the announcement publication
+date as `date` (YYYY-MM-DD), a short `topic`, a factual `summary` and the
+official HTTPS notice as `source`. Check that the notice identifies the exact
+domain. The builder currently allows www.justice.gov. Review additional
+agency hosts before extending the allowlist and adjust the displayed credit.
+Leave the watchlist report field blank unless a separate report date is known.
+Retain cards when retiring a name so archived observations keep their context.
+No observations are backdated. Cases and their links require editorial review,
+while the existing six-hour collector updates measurements automatically.
+
+Run the development checks below, commit the changes and push to main. A
+watchlist change triggers collection and Pages publication. Verify the public
+case card against the notice, then check the new capture timestamp and
+`data/status.json` for failures. A newly added card can appear before its first
+observation arrives.
+
+To request another check, run **Takedown watcher · Collect** from the Actions tab.
 When it records a change it commits the history and starts
 **Browser tool · Check and publish**, which redeploys the page.
 

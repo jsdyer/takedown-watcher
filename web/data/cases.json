@@ -1,0 +1,44 @@
+[
+  {
+    "target": "tickmilleas.com",
+    "date": "2025-12-02",
+    "topic": "Investment impersonation",
+    "summary": "The Justice Department announced a seizure connected to a purported investment platform. It described a seizure notice that visitors could still load.",
+    "source": "https://www.justice.gov/opa/pr/justice-department-announces-seizure-tai-chang-scam-compound-domain-used-cryptocurrency"
+  },
+  {
+    "target": "nft-uni.com",
+    "date": "2025-04-08",
+    "topic": "Cryptocurrency fraud investigation",
+    "summary": "Federal prosecutors in New York announced a second domain seizure in an investigation involving a Warren County resident. Compare the earlier 2024 case below.",
+    "source": "https://www.justice.gov/usao-ndny/pr/secret-service-seizes-another-web-domain-used-furtherance-cryptocurrency-pig"
+  },
+  {
+    "target": "okex-nft.net",
+    "date": "2024-05-16",
+    "topic": "Cryptocurrency fraud investigation",
+    "summary": "The U.S. Secret Service seized this name after investigating transfers to a purported investment service. Compare its present DNS and registration with the 2025 New York case.",
+    "source": "https://www.justice.gov/usao-ndny/pr/secret-service-seizes-web-domain-used-furtherance-cryptocurrency-pig-butchering-scheme"
+  },
+  {
+    "target": "raidforums.com",
+    "date": "2022-04-12",
+    "topic": "RaidForums",
+    "summary": "The Justice Department named three domains in its announcement about a forum allegedly used to trade stolen data. This entry follows the main name only.",
+    "source": "https://www.justice.gov/archives/opa/pr/united-states-leads-seizure-one-world-s-largest-hacker-forums-and-arrests-administrator"
+  },
+  {
+    "target": "freevaccinecovax.org",
+    "date": "2021-05-03",
+    "topic": "Company impersonation",
+    "summary": "Federal prosecutors in Maryland announced a seizure after investigators identified a site allegedly impersonating a vaccine developer to collect personal information.",
+    "source": "https://www.justice.gov/usao-md/pr/maryland-us-attorney-s-office-seizes-domain-name-falsely-purporting-provide-covid-19"
+  },
+  {
+    "target": "weleakinfo.com",
+    "date": "2020-01-16",
+    "topic": "WeLeakInfo",
+    "summary": "The U.S. Attorney’s Office in Washington, DC announced the seizure of a domain associated with a service selling access to information from data breaches.",
+    "source": "https://www.justice.gov/usao-dc/pr/weleakinfocom-domain-name-seized"
+  }
+]

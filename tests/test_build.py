@@ -5,7 +5,7 @@ import sys
 import tempfile
 import unittest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from build import ROOT, build, metadata
+from build import ROOT, build, metadata, case_cards
 
 
 class BuildTests(unittest.TestCase):
@@ -47,6 +47,19 @@ class BuildTests(unittest.TestCase):
                 self.assertEqual('/assets/tool-metrics.js' in page, enabled)
                 self.assertEqual(f'https://coolcode.ca/report/?tool={slug}' in page, enabled)
                 self.assertNotIn("{{", page)
+
+    def test_added_case_escapes_text_and_links_only_to_official_notice(self):
+        case = dict(target="extra.example", date="2025-05-01", topic="<test>",
+                    summary="A & B", source="https://www.justice.gov/notice")
+        markup = case_cards([case])
+        self.assertIn("extra[.]example", markup)
+        self.assertIn("&lt;test&gt;", markup)
+        self.assertNotIn('href="https://extra.example', markup)
+        for changes in (dict(source="https://www.justice.gov.example/"), dict(date="bad")):
+            with self.assertRaises(ValueError):
+                case_cards([{**case, **changes}])
+        with self.assertRaises(ValueError):
+            case_cards([case, case])
 
     def test_url_matches_tool_id(self):
         self.edit(url="/different/")

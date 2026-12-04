@@ -70,6 +70,13 @@ def main():
         site = Path(temporary) / "takedown-watcher"
         shutil.copytree(ROOT / "dist", site)
         (site / "data/history.json").write_text(json.dumps(HISTORY))
+        # Use a synthetic case without depending on the current editorial list.
+        page_path = site / "index.html"
+        html = page_path.read_text()
+        import re
+        html = re.sub(r'<article class="case".*?</article>',
+                      '', html, flags=re.S).replace('id="cases">', 'id="cases"><article class="case" data-target="still-up.example"><a class="notice" href="https://www.justice.gov/">Notice</a><p class="reading"></p></article>')
+        page_path.write_text(html)
         server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=temporary))
         threading.Thread(target=server.serve_forever, daemon=True).start()
         try:
@@ -85,7 +92,12 @@ def main():
                 page.wait_for_selector("#targets tbody tr")
                 rows = page.locator("#targets tbody tr")
                 assert rows.count() == 2, rows.count()
-                assert "still-up.example" in rows.nth(0).inner_text()
+                assert "still-up[.]example" in rows.nth(0).inner_text()
+                page.locator(".case button").click()
+                assert "still-up[.]example" in page.locator("#detail-title").inner_text()
+                assert page.locator("#details a.notice").count() == 1
+                assert page.locator("a[href*='still-up.example']").count() == 0
+                assert "2026-11-23" in page.locator(".case").inner_text()
                 assert "On hold" in rows.nth(1).inner_text() and "2 days" in rows.nth(1).inner_text()
                 page.locator("#show-removed").check()
                 assert rows.count() == 3

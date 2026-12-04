@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build a browser tool using Python's standard library; no network required."""
+from datetime import date
 from html import escape
 import json
 from pathlib import Path
@@ -40,6 +41,28 @@ def metadata(root=ROOT):
     return tool
 
 
+def case_cards(records):
+    seen = set()
+    cards = []
+    for record in sorted(records, key=lambda x: x["date"], reverse=True):
+        name = record["target"]
+        url = record["source"]
+        day = date.fromisoformat(record["date"]).isoformat()
+        if name in seen or not re.fullmatch(r"[a-z0-9.-]+", name):
+            raise ValueError("Duplicate or invalid case domain")
+        seen.add(name)
+        if not url.startswith("https://www.justice.gov/") or urlsplit(url).netloc != "www.justice.gov":
+            raise ValueError("Review and allowlist the official source before publication")
+        cards.append(
+            f'<article class="case" data-target="{name}"><h3>{escape(record["topic"])}</h3>'
+            f'<code>{name.replace(".", "[.]")}</code>'
+            f'<p>{escape(record["summary"])}</p>'
+            f'<a class="notice" href="{escape(url)}" rel="noreferrer">U.S. Justice Department announcement · {day}</a>'
+            '<p class="reading">No published check shown.</p></article>'
+        )
+    return "".join(cards)
+
+
 def build(root=ROOT):
     tool = metadata(root)
     output = root / "dist"
@@ -58,6 +81,7 @@ def build(root=ROOT):
             if placeholder not in page:
                 raise ValueError(f"Missing template placeholder: {placeholder}")
             page = page.replace(placeholder, escape(tool[key], quote=True))
+        page = page.replace("{{CASES}}", case_cards(json.loads((web / "data/cases.json").read_text())))
         slug = tool["id"]
         on_coolcode = (
             slug != "coolcode-tool-template"
