@@ -1,12 +1,12 @@
 {
  "classification_note": "Version 2 reclassifies stored observations without changing their observation times; ordinary failures do not establish takedown or responsibility.",
- "last_run": "2026-12-11T02:32:05Z",
+ "last_run": "2026-12-11T08:28:26Z",
  "last_run_summary": {
   "checked": 8,
   "failed": 0,
   "watched": 8
  },
- "last_success": "2026-12-11T02:32:05Z",
+ "last_success": "2026-12-11T08:28:26Z",
  "schema": 1,
  "targets": {
   "example.com": {
@@ -77,7 +77,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-11T02:32:05Z",
+    "at": "2026-12-11T08:28:26Z",
     "classification_version": 2,
     "dns": {
      "a": [
@@ -138,7 +138,7 @@
     "state": "live"
    },
    "first_checked": "2026-11-24T05:49:02Z",
-   "last_checked": "2026-12-11T02:32:05Z",
+   "last_checked": "2026-12-11T08:28:26Z",
    "note": "Reserved control for an ordinary web response",
    "reported": null,
    "target": "example.com",
@@ -346,7 +346,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-11T02:32:05Z",
+    "at": "2026-12-11T08:28:26Z",
     "classification_version": 2,
     "dns": {
      "a": [
@@ -405,7 +405,7 @@
     "state": "live"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-11T02:32:05Z",
+   "last_checked": "2026-12-11T08:28:26Z",
    "note": "Company impersonation",
    "reported": null,
    "target": "freevaccinecovax.org",
@@ -601,7 +601,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-11T02:32:05Z",
+    "at": "2026-12-11T08:28:26Z",
     "classification_version": 2,
     "dns": {
      "a": [
@@ -623,7 +623,21 @@
      "ip": "12.97.28.149"
     },
     "rdap": {
-     "error": "The read operation timed out"
+     "expires": "2027-11-03T01:40:56Z",
+     "found": true,
+     "nameservers": [
+      "ns1.usssdomainseizure.com",
+      "ns2.usssdomainseizure.com"
+     ],
+     "registered": "2023-11-03T01:40:56Z",
+     "registrar": "Gname.com Pte. Ltd.",
+     "registrar_abuse": "complaint@gname.com",
+     "statuses": [
+      "client transfer prohibited",
+      "server delete prohibited",
+      "server transfer prohibited",
+      "server update prohibited"
+     ]
     },
     "reputation": {
      "isp": "COMMUNICATION CENTER",
@@ -634,7 +648,7 @@
     "state": "unreachable"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-11T02:32:05Z",
+   "last_checked": "2026-12-11T08:28:26Z",
    "note": "Cryptocurrency fraud investigation",
    "reported": null,
    "target": "nft-uni.com",
@@ -661,7 +675,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-11T02:32:05Z",
+    "at": "2026-12-11T08:28:26Z",
     "classification_version": 2,
     "dns": {
      "a": [],
@@ -675,7 +689,7 @@
     "state": "nxdomain"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-11T02:32:05Z",
+   "last_checked": "2026-12-11T08:28:26Z",
    "note": "Cryptocurrency fraud investigation",
    "reported": null,
    "target": "okex-nft.net",
@@ -750,7 +764,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-11T02:32:05Z",
+    "at": "2026-12-11T08:28:26Z",
     "classification_version": 2,
     "dns": {
      "a": [
@@ -812,7 +826,7 @@
     "state": "live"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-11T02:32:05Z",
+   "last_checked": "2026-12-11T08:28:26Z",
    "note": "RaidForums",
    "reported": null,
    "target": "raidforums.com",
@@ -839,7 +853,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-11T02:32:05Z",
+    "at": "2026-12-11T08:28:26Z",
     "classification_version": 2,
     "dns": {
      "a": [],
@@ -848,12 +862,12 @@
     },
     "http": null,
     "rdap": {
-     "found": false
+     "error": "RDAP lookup failed (HTTP 429)"
     },
     "state": "nxdomain"
    },
    "first_checked": "2026-11-24T05:49:02Z",
-   "last_checked": "2026-12-11T02:32:05Z",
+   "last_checked": "2026-12-11T08:28:26Z",
    "note": "Reserved control for a name that cannot resolve",
    "reported": null,
    "target": "takedown-demo.invalid",
@@ -928,7 +942,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-11T02:32:05Z",
+    "at": "2026-12-11T08:28:26Z",
     "classification_version": 2,
     "dns": {
      "a": [
@@ -965,7 +979,21 @@
      "ip": "104.21.65.110"
     },
     "rdap": {
-     "error": "The read operation timed out"
+     "expires": "2027-11-05T03:41:55Z",
+     "found": true,
+     "nameservers": [
+      "ns1.fbi.seized.gov",
+      "ns2.fbi.seized.gov"
+     ],
+     "registered": "2025-11-05T03:41:55Z",
+     "registrar": "Gname.com Pte. Ltd.",
+     "registrar_abuse": "complaint@gname.com",
+     "statuses": [
+      "client transfer prohibited",
+      "server delete prohibited",
+      "server transfer prohibited",
+      "server update prohibited"
+     ]
     },
     "reputation": {
      "isp": "Cloudflare, Inc.",
@@ -976,7 +1004,7 @@
     "state": "live"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-11T02:32:05Z",
+   "last_checked": "2026-12-11T08:28:26Z",
    "note": "Investment impersonation",
    "reported": null,
    "target": "tickmilleas.com",
@@ -1017,7 +1045,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-11T02:32:05Z",
+    "at": "2026-12-11T08:28:26Z",
     "classification_version": 2,
     "dns": {
      "a": [],
@@ -1045,7 +1073,7 @@
     "state": "no-address"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-11T02:32:05Z",
+   "last_checked": "2026-12-11T08:28:26Z",
    "note": "WeLeakInfo",
    "reported": null,
    "target": "weleakinfo.com",
