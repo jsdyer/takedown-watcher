@@ -1,12 +1,12 @@
 {
  "classification_note": "Version 2 reclassifies stored observations without changing their observation times; ordinary failures do not establish takedown or responsibility.",
- "last_run": "2026-12-10T23:11:02Z",
+ "last_run": "2026-12-11T02:32:05Z",
  "last_run_summary": {
   "checked": 8,
   "failed": 0,
   "watched": 8
  },
- "last_success": "2026-12-10T23:11:02Z",
+ "last_success": "2026-12-11T02:32:05Z",
  "schema": 1,
  "targets": {
   "example.com": {
@@ -77,7 +77,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-10T23:11:02Z",
+    "at": "2026-12-11T02:32:05Z",
     "classification_version": 2,
     "dns": {
      "a": [
@@ -138,7 +138,7 @@
     "state": "live"
    },
    "first_checked": "2026-11-24T05:49:02Z",
-   "last_checked": "2026-12-10T23:11:02Z",
+   "last_checked": "2026-12-11T02:32:05Z",
    "note": "Reserved control for an ordinary web response",
    "reported": null,
    "target": "example.com",
@@ -346,7 +346,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-10T23:11:02Z",
+    "at": "2026-12-11T02:32:05Z",
     "classification_version": 2,
     "dns": {
      "a": [
@@ -379,7 +379,22 @@
      "ip": "54.235.210.28"
     },
     "rdap": {
-     "error": "The read operation timed out"
+     "expires": "2027-04-20T12:00:35.941Z",
+     "found": true,
+     "nameservers": [
+      "ns1.seizedservers.com",
+      "ns2.seizedservers.com"
+     ],
+     "registered": "2021-04-20T12:00:35.941Z",
+     "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+     "registrar_abuse": "abuse@publicdomainregistry.com",
+     "statuses": [
+      "client transfer prohibited",
+      "server delete prohibited",
+      "server renew prohibited",
+      "server transfer prohibited",
+      "server update prohibited"
+     ]
     },
     "reputation": {
      "isp": "Amazon.com, Inc.",
@@ -390,7 +405,7 @@
     "state": "live"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-10T23:11:02Z",
+   "last_checked": "2026-12-11T02:32:05Z",
    "note": "Company impersonation",
    "reported": null,
    "target": "freevaccinecovax.org",
@@ -586,7 +601,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-10T23:11:02Z",
+    "at": "2026-12-11T02:32:05Z",
     "classification_version": 2,
     "dns": {
      "a": [
@@ -619,7 +634,7 @@
     "state": "unreachable"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-10T23:11:02Z",
+   "last_checked": "2026-12-11T02:32:05Z",
    "note": "Cryptocurrency fraud investigation",
    "reported": null,
    "target": "nft-uni.com",
@@ -646,7 +661,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-10T23:11:02Z",
+    "at": "2026-12-11T02:32:05Z",
     "classification_version": 2,
     "dns": {
      "a": [],
@@ -660,7 +675,7 @@
     "state": "nxdomain"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-10T23:11:02Z",
+   "last_checked": "2026-12-11T02:32:05Z",
    "note": "Cryptocurrency fraud investigation",
    "reported": null,
    "target": "okex-nft.net",
@@ -735,7 +750,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-10T23:11:02Z",
+    "at": "2026-12-11T02:32:05Z",
     "classification_version": 2,
     "dns": {
      "a": [
@@ -797,7 +812,7 @@
     "state": "live"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-10T23:11:02Z",
+   "last_checked": "2026-12-11T02:32:05Z",
    "note": "RaidForums",
    "reported": null,
    "target": "raidforums.com",
@@ -824,7 +839,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-10T23:11:02Z",
+    "at": "2026-12-11T02:32:05Z",
     "classification_version": 2,
     "dns": {
      "a": [],
@@ -838,7 +853,7 @@
     "state": "nxdomain"
    },
    "first_checked": "2026-11-24T05:49:02Z",
-   "last_checked": "2026-12-10T23:11:02Z",
+   "last_checked": "2026-12-11T02:32:05Z",
    "note": "Reserved control for a name that cannot resolve",
    "reported": null,
    "target": "takedown-demo.invalid",
@@ -913,7 +928,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-10T23:11:02Z",
+    "at": "2026-12-11T02:32:05Z",
     "classification_version": 2,
     "dns": {
      "a": [
@@ -950,21 +965,7 @@
      "ip": "104.21.65.110"
     },
     "rdap": {
-     "expires": "2027-11-05T03:41:55Z",
-     "found": true,
-     "nameservers": [
-      "ns1.fbi.seized.gov",
-      "ns2.fbi.seized.gov"
-     ],
-     "registered": "2025-11-05T03:41:55Z",
-     "registrar": "Gname.com Pte. Ltd.",
-     "registrar_abuse": "complaint@gname.com",
-     "statuses": [
-      "client transfer prohibited",
-      "server delete prohibited",
-      "server transfer prohibited",
-      "server update prohibited"
-     ]
+     "error": "The read operation timed out"
     },
     "reputation": {
      "isp": "Cloudflare, Inc.",
@@ -975,7 +976,7 @@
     "state": "live"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-10T23:11:02Z",
+   "last_checked": "2026-12-11T02:32:05Z",
    "note": "Investment impersonation",
    "reported": null,
    "target": "tickmilleas.com",
@@ -1016,7 +1017,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-10T23:11:02Z",
+    "at": "2026-12-11T02:32:05Z",
     "classification_version": 2,
     "dns": {
      "a": [],
@@ -1044,7 +1045,7 @@
     "state": "no-address"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-10T23:11:02Z",
+   "last_checked": "2026-12-11T02:32:05Z",
    "note": "WeLeakInfo",
    "reported": null,
    "target": "weleakinfo.com",
