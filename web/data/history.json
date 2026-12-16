@@ -1,12 +1,12 @@
 {
  "classification_note": "Version 2 reclassifies stored observations without changing their observation times; ordinary failures do not establish takedown or responsibility.",
- "last_run": "2026-12-16T02:33:37Z",
+ "last_run": "2026-12-16T08:36:41Z",
  "last_run_summary": {
   "checked": 8,
   "failed": 0,
   "watched": 8
  },
- "last_success": "2026-12-16T02:33:37Z",
+ "last_success": "2026-12-16T08:36:41Z",
  "schema": 1,
  "targets": {
   "example.com": {
@@ -77,7 +77,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-16T02:33:37Z",
+    "at": "2026-12-16T08:36:41Z",
     "classification_version": 2,
     "dns": {
      "a": [
@@ -114,7 +114,20 @@
      "ip": "104.20.23.154"
     },
     "rdap": {
-     "error": "RDAP lookup failed (HTTP 429)"
+     "expires": "2027-08-13T04:00:00Z",
+     "found": true,
+     "nameservers": [
+      "elliott.ns.cloudflare.com",
+      "hera.ns.cloudflare.com"
+     ],
+     "registered": "1995-08-14T04:00:00Z",
+     "registrar": "RESERVED-Internet Assigned Numbers Authority",
+     "registrar_abuse": null,
+     "statuses": [
+      "client delete prohibited",
+      "client transfer prohibited",
+      "client update prohibited"
+     ]
     },
     "reputation": {
      "isp": "Cloudflare, Inc.",
@@ -125,7 +138,7 @@
     "state": "live"
    },
    "first_checked": "2026-11-24T05:49:02Z",
-   "last_checked": "2026-12-16T02:33:37Z",
+   "last_checked": "2026-12-16T08:36:41Z",
    "note": "Reserved control for an ordinary web response",
    "reported": null,
    "target": "example.com",
@@ -333,7 +346,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-16T02:33:37Z",
+    "at": "2026-12-16T08:36:41Z",
     "classification_version": 2,
     "dns": {
      "a": [
@@ -392,7 +405,7 @@
     "state": "live"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-16T02:33:37Z",
+   "last_checked": "2026-12-16T08:36:41Z",
    "note": "Company impersonation",
    "reported": null,
    "target": "freevaccinecovax.org",
@@ -588,7 +601,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-16T02:33:37Z",
+    "at": "2026-12-16T08:36:41Z",
     "classification_version": 2,
     "dns": {
      "a": [
@@ -635,7 +648,7 @@
     "state": "unreachable"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-16T02:33:37Z",
+   "last_checked": "2026-12-16T08:36:41Z",
    "note": "Cryptocurrency fraud investigation",
    "reported": null,
    "target": "nft-uni.com",
@@ -662,7 +675,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-16T02:33:37Z",
+    "at": "2026-12-16T08:36:41Z",
     "classification_version": 2,
     "dns": {
      "a": [],
@@ -676,7 +689,7 @@
     "state": "nxdomain"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-16T02:33:37Z",
+   "last_checked": "2026-12-16T08:36:41Z",
    "note": "Cryptocurrency fraud investigation",
    "reported": null,
    "target": "okex-nft.net",
@@ -751,14 +764,16 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-16T02:33:37Z",
+    "at": "2026-12-16T08:36:41Z",
     "classification_version": 2,
     "dns": {
      "a": [
-      "172.64.80.1"
+      "104.21.49.28",
+      "172.67.140.128"
      ],
      "aaaa": [
-      "2606:4700:130:436c:6f75:6466:6c61:7265"
+      "2606:4700:3031::6815:311c",
+      "2606:4700:3034::ac43:8c80"
      ],
      "status": "NOERROR"
     },
@@ -783,7 +798,7 @@
      "as_name": "Cloudflare, Inc.",
      "asn": "AS13335",
      "country_code": "US",
-     "ip": "172.64.80.1"
+     "ip": "104.21.49.28"
     },
     "rdap": {
      "expires": "2031-03-04T09:36:24Z",
@@ -804,14 +819,14 @@
     },
     "reputation": {
      "isp": "Cloudflare, Inc.",
-     "reports": 16,
+     "reports": 0,
      "score": 0,
      "usage": "Content Delivery Network"
     },
     "state": "live"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-16T02:33:37Z",
+   "last_checked": "2026-12-16T08:36:41Z",
    "note": "RaidForums",
    "reported": null,
    "target": "raidforums.com",
@@ -838,7 +853,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-16T02:33:37Z",
+    "at": "2026-12-16T08:36:41Z",
     "classification_version": 2,
     "dns": {
      "a": [],
@@ -852,7 +867,7 @@
     "state": "nxdomain"
    },
    "first_checked": "2026-11-24T05:49:02Z",
-   "last_checked": "2026-12-16T02:33:37Z",
+   "last_checked": "2026-12-16T08:36:41Z",
    "note": "Reserved control for a name that cannot resolve",
    "reported": null,
    "target": "takedown-demo.invalid",
@@ -927,14 +942,16 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-16T02:33:37Z",
+    "at": "2026-12-16T08:36:41Z",
     "classification_version": 2,
     "dns": {
      "a": [
-      "172.64.80.1"
+      "104.21.65.110",
+      "172.67.162.245"
      ],
      "aaaa": [
-      "2606:4700:130:436c:6f75:6466:6c61:7265"
+      "2606:4700:3032::ac43:a2f5",
+      "2606:4700:3034::6815:416e"
      ],
      "status": "NOERROR"
     },
@@ -959,7 +976,7 @@
      "as_name": "Cloudflare, Inc.",
      "asn": "AS13335",
      "country_code": "US",
-     "ip": "172.64.80.1"
+     "ip": "104.21.65.110"
     },
     "rdap": {
      "expires": "2027-11-05T03:41:55Z",
@@ -980,14 +997,14 @@
     },
     "reputation": {
      "isp": "Cloudflare, Inc.",
-     "reports": 16,
+     "reports": 0,
      "score": 0,
      "usage": "Content Delivery Network"
     },
     "state": "live"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-16T02:33:37Z",
+   "last_checked": "2026-12-16T08:36:41Z",
    "note": "Investment impersonation",
    "reported": null,
    "target": "tickmilleas.com",
@@ -1028,7 +1045,7 @@
    ],
    "current": {
     "actor": null,
-    "at": "2026-12-16T02:33:37Z",
+    "at": "2026-12-16T08:36:41Z",
     "classification_version": 2,
     "dns": {
      "a": [],
@@ -1056,7 +1073,7 @@
     "state": "no-address"
    },
    "first_checked": "2026-12-04T19:20:57Z",
-   "last_checked": "2026-12-16T02:33:37Z",
+   "last_checked": "2026-12-16T08:36:41Z",
    "note": "WeLeakInfo",
    "reported": null,
    "target": "weleakinfo.com",
